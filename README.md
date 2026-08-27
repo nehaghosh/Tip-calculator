@@ -31,39 +31,28 @@ A simple and user-friendly Android application for calculating tips and splittin
 
 The app opens with the default 15% tip selection, one person, and empty calculation results.
 
-![Initial Screen](screenshots/01-initial-screen.png)
+<img width="463" height="1028" alt="image" src="https://github.com/user-attachments/assets/74a047a6-b4b3-4bcc-b3e2-7083d2dd1a0f" />
+
 
 ### 2. Filled Input
 
 A bill amount has been entered and the bill is configured to be split between three people.
 
-![Filled Input](screenshots/02-filled-input.png)
+<img width="463" height="1028" alt="image" src="https://github.com/user-attachments/assets/1d4836c6-6d25-4bcb-bcac-68c78cdb0ae0" />
+
 
 ### 3. Before Calculation
 
 A bill amount of ₹6999 is entered with one person selected, but the calculation has not yet been performed.
 
-![Before Calculation](screenshots/03-before-calculation.png)
+<img width="459" height="1019" alt="image" src="https://github.com/user-attachments/assets/c47659a6-fb55-441e-b419-cb73626cfb74" />
+
 
 ### 4. After Calculation
 
 After pressing **Calculate**, the app displays the tip amount, total bill, and per-person amount, along with a confirmation notification.
 
-![After Calculation](screenshots/04-after-calculation.png)
-
-## 📂 Project Files
-
-```text
-Tip-Calculator-Android/
-├── MainActivity.kt
-├── activity_main.xml
-├── colors.xml
-└── screenshots/
-    ├── 01-initial-screen.png
-    ├── 02-filled-input.png
-    ├── 03-before-calculation.png
-    └── 04-after-calculation.png
-```
+<img width="461" height="1025" alt="image" src="https://github.com/user-attachments/assets/c66360c0-f151-40ab-8134-897a49a08c98" />
 
 ## 🚀 How It Works
 
