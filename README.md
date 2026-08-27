@@ -66,7 +66,3 @@ After pressing **Calculate**, the app displays the tip amount, total bill, and p
 ## 📌 Main Calculation
 
 The application calculates the tip using the selected percentage and adds it to the original bill. If bill splitting is enabled, the final total is divided by the selected number of people.
-
-## 👩‍💻 Project
-
-**Project:** Tip Calculator – Android App
